@@ -1,0 +1,4 @@
+Run the backend JSON server through this:
+    json-server data/db.json -m ./node_modules/json-server-auth -r data/routes.json --port 8000
+
+or directly using node data/server.js    
